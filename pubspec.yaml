@@ -1,0 +1,25 @@
+name: senpai_wind
+description: "周囲の音を拾い、先輩風を吹かす発言を検出して風速とアニメーションで可視化するアプリ。"
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # マイク音声のリアルタイム文字起こし
+  speech_to_text: ^7.0.0
+  # マイク権限の取得
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
